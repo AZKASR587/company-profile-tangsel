@@ -11,8 +11,8 @@
     <!-- Bootstrap Icons CDN -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
 
-    <!-- Vite Assets (Opsional jika pakai JS/SCSS sendiri) -->
-    @vite(['resources/sass/app.scss', 'resources/js/app.js'])
+    <!-- Vite Assets -->
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="bg-light d-flex flex-column min-vh-100 overflow-x-hidden">
 
